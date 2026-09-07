@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday Kak Sania!</title>
+  <style>
+    :root{
+      --pink-1:#ffd6e8;
+      --pink-2:#ffb3d1;
+      --rose:#ff7aa2;
+      --accent:#ff4d8a;
+      --white:#fff;
+      --shadow: 0 6px 18px rgba(0,0,0,0.12);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(160deg, var(--pink-1) 0%, var(--pink-2) 50%, #ffeef6 100%);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+      color:#3a0b1d;
+    }
+
+    .card{
+      width:min(920px,95%);
+      background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(255,248,252,0.95));
+      border-radius:20px;
+      padding:36px;
+      box-shadow: var(--shadow);
+      position:relative;
+      overflow:hidden;
+      text-align:center;
+    }
+
+    h1{
+      margin:6px 0 8px;
+      font-size: clamp(28px, 6vw, 48px);
+      letter-spacing:1px;
+      color:var(--accent);
+      text-shadow: 0 2px 0 rgba(255,255,255,0.6);
+    }
+    p.lead{
+      margin:0 0 18px;
+      color:#5a2231;
+      font-size: clamp(14px, 2.2vw, 18px);
+    }
+
+    .cake{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      margin-top:8px;
+      background: linear-gradient(90deg, rgba(255,255,255,0.9), rgba(255,240,248,0.9));
+      padding:8px 14px;
+      border-radius:999px;
+      border:1px solid rgba(255,100,160,0.12);
+      box-shadow: 0 6px 10px rgba(255,120,170,0.06);
+      color:var(--rose);
+      font-weight:600;
+    }
+    .cake .icon{
+      font-size:20px;
+    }
+
+    .balloon {
+      position:absolute;
+      bottom:-160px;
+      width:72px;
+      height:98px;
+      border-radius:60% 60% 58% 58%;
+      transform-origin:center bottom;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+      display:flex;
+      align-items:flex-end;
+      justify-content:center;
+      animation: floatUp linear infinite;
+      opacity:0.98;
+    }
+    .balloon:after{
+      content:"";
+      width:4px;
+      height:36px;
+      background:linear-gradient(#fff3,#ffe3);
+      margin-bottom:-18px;
+      border-radius:2px;
+      transform:rotate(0deg);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.6);
+    }
+    .b1{ left:8%; background: radial-gradient(circle at 30% 20%, #fff2, rgba(255,120,170,0.96)); animation-duration:10s; animation-delay:0s; transform:translateX(0) rotate(-6deg); }
+    .b2{ left:22%; width:56px; height:76px; background: radial-gradient(circle at 40% 25%, #fff2, rgba(255,200,220,0.96)); animation-duration:12s; animation-delay:1.4s; transform:translateX(10px); }
+    .b3{ left:40%; background: radial-gradient(circle at 35% 18%, #fff2, rgba(255,150,190,0.98)); animation-duration:11s; animation-delay:0.6s; }
+    .b4{ left:60%; background: radial-gradient(circle at 30% 22%, #fff2, rgba(255,100,150,0.98)); animation-duration:9s; animation-delay:0.9s; }
+    .b5{ left:78%; width:64px; height:86px; background: radial-gradient(circle at 28% 20%, #fff2, rgba(255,170,205,0.96)); animation-duration:13s; animation-delay:0.2s; transform:translateX(-6px); }
+
+    @keyframes floatUp{
+      0%{ transform: translateY(0) }
+      25%{ transform: translateY(-40vh) rotate(4deg) }
+      50%{ transform: translateY(-80vh) rotate(-6deg) }
+      75%{ transform: translateY(-120vh) rotate(3deg) }
+      100%{ transform: translateY(-160vh) rotate(-2deg) }
+    }
+
+    .confetti {
+      pointer-events:none;
+      position:absolute;
+      inset:0;
+      overflow:hidden;
+    }
+    .confetti span{
+      position:absolute;
+      width:10px;height:10px;border-radius:2px;
+      opacity:0.95;
+      animation: confettiFall linear infinite;
+    }
+    @keyframes confettiFall{
+      0%{ transform: translateY(-10vh) rotate(0); opacity:1 }
+      100%{ transform: translateY(110vh) rotate(600deg); opacity:0.2 }
+    }
+
+    .note{ margin-top:18px; font-size:13px; color:#7a3e4a; opacity:0.95; }
+
+    @media (max-width:560px){
+      .card{ padding:22px; border-radius:16px; }
+      .cake{ padding:6px 10px; gap:8px }
+    }
+  </style>
+</head>
+<body>
+  <div class="card" role="main" aria-label="Ucapan ulang tahun Kak Sania">
+    <div style="position:relative;z-index:2">
+      <h1>🎉 Happy Birthday, danis! 🎉</h1>
+      <p class="lead">Cie naik 20 — HBD deh!</p>
+
+      <div class="cake" aria-hidden="true">
+        <div class="icon">🍰</div>
+        <div>20 • Sweet Day</div>
+      </div>
+
+      <div class="note">from atis</div>
+    </div>
+
+    <!-- Balloons -->
+    <div class="balloon b1" aria-hidden="true"></div>
+    <div class="balloon b2" aria-hidden="true"></div>
+    <div class="balloon b3" aria-hidden="true"></div>
+    <div class="balloon b4" aria-hidden="true"></div>
+    <div class="balloon b5" aria-hidden="true"></div>
+
+    <!-- Confetti -->
+    <div class="confetti" aria-hidden="true" id="confetti"></div>
+  </div>
+
+  <script>
+    // Generate simple confetti pieces
+    (function createConfetti(){
+      const container = document.getElementById('confetti');
+      const colors = ['#ffe6f0','#ffd1e6','#ffb3d9','#ff99cc','#ffd8e8','#fff0f6'];
+      const count = 24;
+      for(let i=0;i<count;i++){
+        const s = document.createElement('span');
+        const left = Math.random()*100;
+        const size = 6 + Math.random()*14;
+        s.style.left = left + '%';
+        s.style.top = (Math.random()*-20) + 'vh';
+        s.style.width = size + 'px';
+        s.style.height = (size*0.65) + 'px';
+        s.style.background = colors[Math.floor(Math.random()*colors.length)];
+        s.style.borderRadius = (Math.random()*3)+'px';
+        s.style.animationDuration = (6 + Math.random()*6) + 's';
+        s.style.animationDelay = (Math.random()*3)+'s';
+        s.style.transform = 'rotate(' + (Math.random()*360) + 'deg)';
+        container.appendChild(s);
+      }
+    })();
+  </script>
+</body>
+</html>
